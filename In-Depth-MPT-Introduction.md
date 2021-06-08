@@ -215,23 +215,16 @@ First off - take a look at the order I gave those tags to Sayori.  It’s...pret
 
 The answer is that there isn’t any!  The MPT doesn’t care in the slightest about the order of attribute tags for a pose - each of these statements would result in exactly the same image as the picture above, and are all equally valid:
 
-“show sayori rup -awkw -mb cry oe”
-“show sayori -mb cry -awkw oe rup”
-“show sayori cry rup -mb oe -awkw”
-“show sayori rup cry -awkw oe -mb”
-“show sayori oe -mb rup -awkw cry”
-(etc, etc)
+* “show sayori rup -awkw -mb cry oe”
+* “show sayori -mb cry -awkw oe rup”
+* “show sayori cry rup -mb oe -awkw”
+* “show sayori rup cry -awkw oe -mb”
+* “show sayori oe -mb rup -awkw cry”
+* (etc, etc)
 
 This is another huge advantage the MPT has over the pose tool in terms of speed and usability; the pose tool requires both that you feed it a value for each and every spot in the tag - which is particularly draining when you’re typing out the same tag over and over except for one change in the tag - as well as also requiring that you get the order right each and every time.  If you accidentally transpose two of the numbers without realizing it, you will end up with a tag that looks like a normal, “correct” tag at a glance - and, worse, remember that you won’t realize this mistake until after you’ve run the perl script and taken a look at it in action!  Guess who’s fixing the problem and running the script again to check that it’s been fixed...
 
 The MPT, however, just doesn’t care - throw the tags in whatever order you think of them!  It’s all fine.
-
-There is one possible exception to this, though as of this writing the exact cause is still being determined.  The leading theory is that this is an issue present in earlier versions of Renpy 7.x, but does not seem to apply when using the current (as of this writing) version of Renpy, 7.3.5.  Test this caveat yourself, and if the following doesn’t seem to apply to you, then you can safely ignore it:
-
-The only known exception to the tag not mattering is when you need to show a character in a particular pose - such as when they first come on screen with a new “show” statement.  It’s possible that Renpy will misinterpret that tag as an attribute, and not assign it as a pose correctly; this will result in your sprite incorrectly displaying.  In that case, the only thing you need to make sure you get the order right for is that the pose itself needs to be the first thing in the list:
-
-“show sayori turned om ce happ b1a” is a valid image.
-“show sayori om ce happ turned b1a” is not a valid image, and will display the “missing graphic” sprite (or not show anything in a finalized build) if you try it.
 
 The next thing - notice some of the tags have a hyphen in front of them?  Specifically “-awkw” and “-mb”?  The hyphen there basically means “remove this tag from the sprite” - so there is no longer the “mb” or “awkw” tags applied to the sprite.  As a result, both of those attributes - the mouth and the nose/blush - return to their defaults like normal.  The mouth specifically defaults to the open mouth for her “cry” mood, which is that large open mouth like you see there, while the nose/blush defaults to just her normal skin tone.
 
@@ -244,24 +237,26 @@ Before you ask, giving two tags only applies if you’re giving it the same tags
 ...Renpy won’t have any problem actually doing that for you.  It’s not necessary to type that since simply giving it the “ce” tag will automatically overwrite the existing “oe” tag, but it won’t break anything to do so.
 
 Okay, so!  I know that was a lot to get through, but now that you’ve gotten through it, you have 95% of the knowledge needed to work with the system and just be off and running!  The other subsections here go into a bit more minute detail about how things work and interact with each other.  Feel free to skip them for the moment - you can come back and read them later.
-2B - Refreshing a Sprite:
+
+## Refreshing a Sprite:
+
 If you’re anything like me and how I use the MPT, you’ll be throwing tags at sprites left and right to do this thing or that thing constantly with characters and their expressions (I do this so often, in fact, that it’s what led me to literally make an entirely new posing system in the first place…).  Sometimes, though, I want to just return most (or all) tags on a sprite to their defaults and start from fresh with the tags that are being applied to the sprite.  This isn’t strictly necessary to do - since you can always just overwrite a tag for an attribute with an appropriate tag instead - but if you want to drop all tags off a sprite and return to all the default values for it with a relatively short command, there’s a series of functions designed specifically for that:
 
-“$ mref()” will drop all tags off Monika’s sprite, if it’s both on-screen and actually using an MPT pose.
-“$ sref()” will do the same for Sayori.
-“$ nref()” will do the same for Natsuki.
-“$ yref()” will do the same for Yuri.
+* “$ mref()” will drop all tags off Monika’s sprite, if it’s both on-screen and actually using an MPT pose.
+* “$ sref()” will do the same for Sayori.
+* “$ nref()” will do the same for Natsuki.
+* “$ yref()” will do the same for Yuri.
 
 If you use any of these lines in your script, then it will return the sprite to all default attributes for whatever pose it is in at the time; this effectively removes all tags (other than their pose) from the sprite, which results in the sprite assuming all defaults.  Without getting into it too much...this is basically what’s happening:
 
-You’re showing a sprite with any number of tags currently applied to them.  Example: Yuri is shown on screen, and is currently:
-“yuri turned angr b2a om ce rup lup awkw”
-You invoke her refresh function:
-“$ yref()”
-After the line that the function runs on, Yuri now has the following tags applied:
-“yuri turned”
-Because there are no longer tags explicitly in place for any of her attributes, they all default to their default values, even if they’re not being shown.  In this specific instance, it’s the equivalent of if you had decided to explicitly show Yuri as:
-“yuri turned neut ldown rdown cm nobl oe brow”
+* You’re showing a sprite with any number of tags currently applied to them.  Example: Yuri is shown on screen, and is currently:
+** “yuri turned angr b2a om ce rup lup awkw”
+* You invoke her refresh function:
+** “$ yref()”
+* After the line that the function runs on, Yuri now has the following tags applied:
+** “yuri turned”
+* Because there are no longer tags explicitly in place for any of her attributes, they all default to their default values, even if they’re not being shown.  In this specific instance, it’s the equivalent of if you had decided to explicitly show Yuri as:
+** “yuri turned neut ldown rdown cm nobl oe brow”
 
 From this point, you could immediately throw new tags onto her if you desired.  Literally the next line after “$ yref()” could then be “show yuri happ om”, and the end result would be an instant and seamless transition from the first sprite shown (“yuri turned angr b2a om ce rup lup awkw”) to the new sprite shown (“yuri happ om”).
 
