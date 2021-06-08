@@ -6,4 +6,4 @@ No matter whether you're a new user or a more experienced coder, to use it in yo
 
 If you're just here to learn how to use the tool for use in your projects, please [click here to go to the Basic User Guide](https://github.com/chronoshag/DDLCMPT/wiki/Basic-User-Guide)!
 
-If you're here to find out more in-depth information about the tool - such as how the logic for it works internally and other topics more directly related to the coding for the MPT - please click here for the Advanced User Guide!
+If you're here to find out more in-depth information about the tool - such as how the logic for it works internally and other topics more directly related to the coding for the MPT - please [click here for the Advanced User Guide](https://github.com/chronoshag/DDLCMPT/wiki/Advanced-User-Guide)!
