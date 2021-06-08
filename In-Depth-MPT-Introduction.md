@@ -2,15 +2,15 @@
 
 So, the idea behind the MPT is twofold:
 
-Being able to have a very robust/versatile posing tag system that allows for quick and intuitive tagging of poses, without slowing the user down beyond the initial learning curve.
-Being able to quickly change between moods and expressions without too much concern for what exact pose or expression you need to go to for most tasks, but leaving the ability to specify a particular expression at any time for when you need the exact right expression for that important emotional moment.
+1. Being able to have a very robust/versatile posing tag system that allows for quick and intuitive tagging of poses, without slowing the user down beyond the initial learning curve.
+2. Being able to quickly change between moods and expressions without too much concern for what exact pose or expression you need to go to for most tasks, but leaving the ability to specify a particular expression at any time for when you need the exact right expression for that important emotional moment.
 
 So, with that in mind, this section will primarily go over how to use it in your project, without delving into the programming and logic details too heavily and just using the base logic (Refer to Section 4 if you’re interested in learning more about that).
 
 If you’re using this, it’s likely that you’re coming from using one of two different main types of posing styles - either the base game’s poses (“show sayori 1a at t11”), or possibly also AgentGold’s posing tool (“show monika u122111 at t11”).  This is a massive oversimplification, but the important thing to note is that in both of those cases, you’re fundamentally doing this:
 
-Indicating which character you’re referring to (Either with “show [CHARACTER] [tag]” or in-line with a line of text from the character like “[CHARACTER ABBREVIATION] [tag] “[dialogue]” “).
-Indicating which pose/expression they’re showing (“show monika [TAG]” or “m [TAG] “dialogue”), by exactly typing in a specific tag.
+1. Indicating which character you’re referring to (Either with “show [CHARACTER] [tag]” or in-line with a line of text from the character like “[CHARACTER ABBREVIATION] [tag] “[dialogue]” “).
+2. Indicating which pose/expression they’re showing (“show monika [TAG]” or “m [TAG] “dialogue”), by exactly typing in a specific tag.
 
 This tool doesn’t change anything about the first part of that - you’re still doing “show monika” or “m [dialogue]” the whole time with this.  What’s different is the second part of that - the tags.
 
@@ -20,9 +20,9 @@ If you’re using AgentGold’s posing tool, you have a lot more versatility, wh
 
 With the MPT, all of these cons are accounted for:
 
-All the tags have relatively straightforward and intuitive names, which are easy to comprehend and remember without having to resort to rote memorization.
-There are also intentionally short tags that you can use as well, if you’re okay with learning shortened tag names to speed along typing/inputting your poses.
-Since they’re built with a feature that’s native to renpy - layeredimage, which is specifically designed to bypass having to create individual definitions for *each* image you wish to use - there is no need to either hand make a new definition or run an external program to do it for you; it just works on the fly, no further coding necessary.
+* All the tags have relatively straightforward and intuitive names, which are easy to comprehend and remember without having to resort to rote memorization.
+* There are also intentionally short tags that you can use as well, if you’re okay with learning shortened tag names to speed along typing/inputting your poses.
+* Since they’re built with a feature that’s native to renpy - layeredimage, which is specifically designed to bypass having to create individual definitions for *each* image you wish to use - there is no need to either hand make a new definition or run an external program to do it for you; it just works on the fly, no further coding necessary.
 
 So, how do you use this?  Well, here’s the big thing to remember - you’re going from one single tag to a multiple part tag that tells renpy what to show on the character.  So, instead of either:
 
@@ -52,12 +52,12 @@ layeredimage:
 
 So far, it’s not looking all that great for the layeredimage system - that’s a whole lotta tags for this particular premade pose, though I’d still argue that every tag for the MPT is more intuitive than either of the old systems.  Here’s a quick breakdown of those tags, for the record:
 
-“turned” is the overall pose for Sayori; it basically denotes that it’s this ¾ view that is her “normal” pose in the game, and not an alternate pose like her “finger tapping” pose.
-“nerv” is the mood in use for this pose.  This is important, but we’ll come back to what it’s actually doing later.  For now, just keep in mind that this tag is present on her.
-“lup” means “left arm up” - or, rather, her right arm, since that’s her right arm but it’s the left arm that we see on screen.
-“om” means that her mouth is open.  This is an automatic tag - we’ll get to what that means later.
-“e1b” is that specific set of eyes - “large pupils, looking to her right”.  This is a specific tag, which means that only those eyes will ever be shown while the tag is in effect.
-“awkw” is her nose area - it’s the “awkward sweat drop” there.
+* “turned” is the overall pose for Sayori; it basically denotes that it’s this ¾ view that is her “normal” pose in the game, and not an alternate pose like her “finger tapping” pose.
+* “nerv” is the mood in use for this pose.  This is important, but we’ll come back to what it’s actually doing later.  For now, just keep in mind that this tag is present on her.
+* “lup” means “left arm up” - or, rather, her right arm, since that’s her right arm but it’s the left arm that we see on screen.
+* “om” means that her mouth is open.  This is an automatic tag - we’ll get to what that means later.
+* “e1b” is that specific set of eyes - “large pupils, looking to her right”.  This is a specific tag, which means that only those eyes will ever be shown while the tag is in effect.
+* “awkw” is her nose area - it’s the “awkward sweat drop” there.
 
 Now that the character’s been shown on screen, this is where the real strength of the MPT and moods come into play.  Our hypothetical script now has Sayori on screen, and now she’s going to be changing pose a bit as she talks and emotes through the script.  First, lets have her drop her arm down:
 
@@ -145,13 +145,13 @@ Basically, every time a sprite in the MPT is shown, everything that’s required
 
 All of the following attributes have defaults on each character if the sprite doesn’t currently have a tag defining it:
 
-The character’s outfit (Defaults to “uniform”.)
-The character’s mood (Defaults to “neut” for “neutral”.)
-The character’s arms (Default to “rdown” and “ldown” for their respective arms.)
-The character’s mouth (Defaults to “cm”, for “closed mouth”, which is an automatic tag that changes based on mood.)
-The character’s nose/blush (Defaults to “nobl”, for “no blush”, which intentionally does not change based on mood.)
-The character’s eyes (Defaults to “oe”, for “open eyes”, which is an automatic tag that changes based on mood.)
-The character’s eyebrows (Defaults to “brow”, which is an automatic tag that changes based on mood..)
+* The character’s outfit (Defaults to “uniform”.)
+* The character’s mood (Defaults to “neut” for “neutral”.)
+* The character’s arms (Default to “rdown” and “ldown” for their respective arms.)
+* The character’s mouth (Defaults to “cm”, for “closed mouth”, which is an automatic tag that changes based on mood.)
+* The character’s nose/blush (Defaults to “nobl”, for “no blush”, which intentionally does not change based on mood.)
+* The character’s eyes (Defaults to “oe”, for “open eyes”, which is an automatic tag that changes based on mood.)
+* The character’s eyebrows (Defaults to “brow”, which is an automatic tag that changes based on mood.)
 
 Each of these attributes can only have one tag in place at a time - if a sprite is passed a tag for an attribute that it already possesses, then the new tag overwrites the old tag.  There’s no worry about tags somehow clashing with each other like this, or needing to remember what tags are already shown on the character if you don’t want to (The one exception being if you make the mistake of passing two tags for the same attribute to a sprite on the same line; this will throw an error in renpy.).
 
