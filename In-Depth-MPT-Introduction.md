@@ -1,4 +1,4 @@
-**This guide is here to give you a more detailed run-down of what the MPT does and why it does it like it does it.  This is a fairly dense read; if you're just looking for how to use it without getting too far into the weeds, [click here to return to the basic guide.](https://github.com/chronoshag/DDLCMPT/wiki/Basic-User-Guide)**
+**This guide is here to give you a more detailed run-down of what the MPT does and why it does it like it does it.  This is a _very_ dense read; if you're just looking for how to use it without getting too far into the weeds, [click here to return to the basic guide.](https://github.com/chronoshag/DDLCMPT/wiki/Basic-User-Guide)**
 
 So, the idea behind the MPT is twofold:
 
@@ -7,12 +7,12 @@ So, the idea behind the MPT is twofold:
 
 So, with that in mind, this section will primarily go over how to use it in your project, without delving into the programming and logic details too heavily and just using the base logic (Refer to Section 4 if you’re interested in learning more about that).
 
-If you’re using this, it’s likely that you’re coming from using one of two different main types of posing styles - either the base game’s poses (“show sayori 1a at t11”), or possibly also AgentGold’s posing tool (“show monika u122111 at t11”).  This is a massive oversimplification, but the important thing to note is that in both of those cases, you’re fundamentally doing this:
+If you’re using this, it’s likely that you’re coming from using one of two different main types of posing styles - either the base game’s poses (`show sayori 1a at t11`), or possibly also AgentGold’s posing tool (`show monika u122111 at t11`).  This is a massive oversimplification, but the important thing to note is that in both of those cases, you’re fundamentally doing this:
 
-1. Indicating which character you’re referring to (Either with “show [CHARACTER] [tag]” or in-line with a line of text from the character like “[CHARACTER ABBREVIATION] [tag] “[dialogue]” “).
-2. Indicating which pose/expression they’re showing (“show monika [TAG]” or “m [TAG] “dialogue”), by exactly typing in a specific tag.
+1. Indicating which character you’re referring to (Either with `show [CHARACTER] [tag]` or in-line with a line of text from the character like `[CHARACTER ABBREVIATION] [tag]` `"[dialogue]"`).
+2. Indicating which pose/expression they’re showing (`show monika [TAG]` or `m [TAG] "dialogue"`), by exactly typing in a specific tag.
 
-This tool doesn’t change anything about the first part of that - you’re still doing “show monika” or “m [dialogue]” the whole time with this.  What’s different is the second part of that - the tags.
+This tool doesn’t change anything about the first part of that - you’re still doing `show monika` or `m "[dialogue]"` the whole time with this.  What’s different is the second part of that - the tags.
 
 If you’re using the base posing system, then you’re basically restricted to the relatively small set of premade expressions for the game, and/or have expanded upon them with more premade expressions...and have to go make a new definition every time you need a new expression to use, which ultimately results in a single tag again.  You also have to do this with the arbitrary set of pose tags that are completely undescriptive and not particularly intuitive, meaning you have to either memorize an entirely different list for each character...or you have to have a cheatsheet out constantly due to said lack of description.
 
@@ -26,15 +26,15 @@ With the MPT, all of these cons are accounted for:
 
 So, how do you use this?  Well, here’s the big thing to remember - you’re going from one single tag to a multiple part tag that tells renpy what to show on the character.  So, instead of either:
 
-“show yuri 1a at t11”
+* `show yuri 1a at t11`
 
 Or 
 
-“show natsuki u213114 at t11”
+* `show natsuki u213114 at t11`
 
 You’re instead doing something like this:
 
-“show sayori turned rup lup happ om e2a awkw at t11”
+* `show sayori turned rup lup happ om e2a awkw at t11`
 
 So, I just went on a tangent saying how much quicker this MPT thing is, and then threw that really long series of tags at you - what gives, right?  I thought this thing was supposed to be quicker and easier!  Well, it still is, for a lot of reasons -  and to really demonstrate the strength of this thing, let’s take a base pose from DDLC and look at how we could show it.  One important thing to keep in mind is that the idea behind the MPT is that it’s intended to work around how posing is really done - which is less to do with how quickly one specific image is brought up on screen, and more to do with how quickly you are able to switch and flow between multiple images over the course of your script.  This is where the advantages of the MPT really become obvious.
 
