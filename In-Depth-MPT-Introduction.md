@@ -250,13 +250,13 @@ If you’re anything like me and how I use the MPT, you’ll be throwing tags at
 If you use any of these lines in your script, then it will return the sprite to all default attributes for whatever pose it is in at the time; this effectively removes all tags (other than their pose) from the sprite, which results in the sprite assuming all defaults.  Without getting into it too much...this is basically what’s happening:
 
 1. You’re showing a sprite with any number of tags currently applied to them.  Example: Yuri is shown on screen, and is currently:
-* “yuri turned angr b2a om ce rup lup awkw”
+> `“yuri turned angr b2a om ce rup lup awkw”`
 2. You invoke her refresh function:
-* “$ yref()”
+> `“$ yref()”`
 3. After the line that the function runs on, Yuri now has the following tags applied:
-* “yuri turned”
+> `“yuri turned”`
 4. Because there are no longer tags explicitly in place for any of her attributes, they all default to their default values, even if they’re not being shown.  In this specific instance, it’s the equivalent of if you had decided to explicitly show Yuri as:
-* “yuri turned neut ldown rdown cm nobl oe brow”
+> `“yuri turned neut ldown rdown cm nobl oe brow”`
 
 From this point, you could immediately throw new tags onto her if you desired.  Literally the next line after “$ yref()” could then be “show yuri happ om”, and the end result would be an instant and seamless transition from the first sprite shown (“yuri turned angr b2a om ce rup lup awkw”) to the new sprite shown (“yuri happ om”).
 
