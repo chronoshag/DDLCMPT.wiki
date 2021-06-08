@@ -1,3 +1,5 @@
+**This Wiki is currently under construction!  We are currently transposing the documentation from the original google docs over to this wiki, as well as updating and improving them in the process.**
+
 Welcome to the wiki for the Mood Posing Tool (MPT) for modding [Doki Doki Literature Club](http://ddlc.moe/)!
 
 The MPT is a specific implementation of the Renpy function, [`layeredimage`](https://www.renpy.org/doc/html/layeredimage.html), that's been provided in one package that's designed to help users making mods for DDLC pose their scripts quickly and easily.  There's a bit of a learning curve, but once you get past it the MPT is a much quicker and more intuitive posing system than any other one out there.
