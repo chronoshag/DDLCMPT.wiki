@@ -4,7 +4,7 @@ This is actually fairly straightforward - simply go grab the latest version from
 
 The MPT was developed in 7.3.2, and has been tested with the most recent Renpy release as of this writing (7.4.5).  Theoretically, earlier versions of Renpy 7.x would work as well, but this is untested and thus we can’t guarantee it’ll work.
 
-Luckily for DDLC modding, DDLC was developed in Renpy 6.99.12.4 - which was one of the last versions released before Renpy 7 was released.  This is relevant to bring up, since it means that upgrading your project to Renpy 7 is likely to generate few - if any - errors that are caused by the change in base code.  Keep in mind that this is a very general statement - your mileage may vary.
+Luckily for DDLC modding, DDLC was developed in Renpy 6.99.12.4 - which was one of the last versions of Renpy 6 released before Renpy 7 was released.  This is relevant to bring up, since it means that upgrading your project to Renpy 7 is likely to generate few - if any - errors that are caused by the change in base code.  Keep in mind that this is a very general statement - your mileage may vary.
 
 In any event, developing with a newer version of Renpy is identical to developing with the older version; add your project to Renpy 7 in whichever manner you did so with 6.99.12.4, and you should be off and rolling.
 
