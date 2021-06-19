@@ -1,6 +1,6 @@
 Once you've upgraded your SDK to use Renpy 7 and have added in the MPT files to your project, you're now able to start posing and using characters with the MPT!
 
-If you'd like a more detailed breakdown of how and why the MPT works like how it does, please read the guide located here.  Be warned, however, that it's a rather lengthy read.  If you're just here to learn how to use the tool directly, then keep reading below.
+**If you'd like a more detailed breakdown of how and why the MPT works like how it does, please read the guide located [here](https://github.com/chronoshag/DDLCMPT/wiki/In-Depth-MPT-Introduction).  Be warned, however, that it's a rather lengthy read.  If you're just here to learn how to use the tool directly, then keep reading below.**
 
 First off, it's important to note that if you're new to how `layeredimage` works, then you'll eventually want to read up on it at some point over on the Renpy documentation; for the moment the most important thing to note is that `layeredimage`s all use text tags called "attributes," and the actual sprite on-screen has one long string that lists all the attributes that exist currently on that sprite.  When you're showing a `layeredimage` sprite and changing how it appears, what you're really doing is adding or subtracting attribute tags to this string to make those changes.  The rest of this guide will likely use the terms "attribute" and "tag" interchangeably, but the official name is "attribute" so far as Renpy's concerned.
 
