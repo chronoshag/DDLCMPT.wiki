@@ -1,4 +1,6 @@
-![](https://drive.google.com/open?id=14U9Jz6WQfnGrKT29Sr7QTGVz4pPbiRJO)**This guide is here to give you a more detailed run-down of what the MPT does and why it does it like it does it.  This is a _very_ dense read; if you're just looking for how to use it without getting too far into the weeds, [click here to return to the basic guide.](https://github.com/chronoshag/DDLCMPT/wiki/Basic-User-Guide)**
+![](https://drive.google.com/open?id=14U9Jz6WQfnGrKT29Sr7QTGVz4pPbiRJO)
+
+**This guide is here to give you a more detailed run-down of what the MPT does and why it does it like it does it.  This is a _very_ dense read; if you're just looking for how to use it without getting too far into the weeds, [click here to return to the basic guide.](https://github.com/chronoshag/DDLCMPT/wiki/Basic-User-Guide)**
 
 So, the idea behind the MPT is twofold:
 
