@@ -40,7 +40,7 @@ So, I just went on a tangent saying how much quicker this MPT thing is, and then
 
 For this first example, we’ll take a base pose that’s available in DDLC and replicate it when possible in both the posetool and the MPT - and in the interests of being fair, this particular expression happens to have a mood tag that covers a lot of the required things going on.  Anyway, here’s what we’re comparing - we’re going to assume that sayori isn’t anywhere on screen yet, and thus have to freshly introduce the character to the screen.  This way, the older systems have as much of a chance as possible:
 
-![01](https://drive.google.com/file/d/14U9Jz6WQfnGrKT29Sr7QTGVz4pPbiRJO/view?usp=sharing)
+!(https://drive.google.com/file/d/14U9Jz6WQfnGrKT29Sr7QTGVz4pPbiRJO/view?usp=sharing)
 
 Base DDLC:
 “show sayori 3l”
