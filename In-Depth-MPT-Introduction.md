@@ -1,5 +1,3 @@
-![](https://drive.google.com/open?id=14U9Jz6WQfnGrKT29Sr7QTGVz4pPbiRJO)
-
 **This guide is here to give you a more detailed run-down of what the MPT does and why it does it like it does it.  This is a _very_ dense read; if you're just looking for how to use it without getting too far into the weeds, [click here to return to the basic guide.](https://github.com/chronoshag/DDLCMPT/wiki/Basic-User-Guide)**
 
 So, the idea behind the MPT is twofold:
@@ -41,8 +39,6 @@ You’re instead doing something like this:
 So, I just went on a tangent saying how much quicker this MPT thing is, and then threw that really long series of tags at you - what gives, right?  I thought this thing was supposed to be quicker and easier!  Well, it still is, for a lot of reasons -  and to really demonstrate the strength of this thing, let’s take a base pose from DDLC and look at how we could show it.  One important thing to keep in mind is that the idea behind the MPT is that it’s intended to work around how posing is really done - which is less to do with how quickly one specific image is brought up on screen, and more to do with how quickly you are able to switch and flow between multiple images over the course of your script.  This is where the advantages of the MPT really become obvious.
 
 For this first example, we’ll take a base pose that’s available in DDLC and replicate it when possible in both the posetool and the MPT - and in the interests of being fair, this particular expression happens to have a mood tag that covers a lot of the required things going on.  Anyway, here’s what we’re comparing - we’re going to assume that sayori isn’t anywhere on screen yet, and thus have to freshly introduce the character to the screen.  This way, the older systems have as much of a chance as possible:
-
-!(https://drive.google.com/open?id=14U9Jz6WQfnGrKT29Sr7QTGVz4pPbiRJO)
 
 Base DDLC:
 “show sayori 3l”
