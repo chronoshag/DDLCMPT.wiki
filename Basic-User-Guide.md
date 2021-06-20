@@ -30,7 +30,7 @@ This way, you can save time by ignoring any attributes you don't want to give va
 
 All of the groups for the tags should be fairly self-explanatory, but the one that needs the real explanation is the "mood" group.  This is the primary way that the MPT's designed to save time and effort for whoever is posing the sprite.
 
-The defaults for the mouth/eyes/eyebrows intentionally change depending on what mood is given to the sprite; e.g. if you give the `sad` tag to a sprite, then all those features change without you having to specify them individually.  You can still specific them, however, and whatever you specify for those attributes will overwrite whatever the default would be for that tag, allowing you to continue to mix and match tags as you see fit.
+The defaults for the mouth/eyes/eyebrows intentionally change depending on what mood is given to the sprite; e.g. if you give the `sad` tag to a sprite, then all those features change without you having to specify them individually.  You can still give specific tags for them, however, and whatever you specify for those attributes will overwrite whatever the default would be for that tag, allowing you to continue to mix and match tags as you see fit.
 
 To fit in with this - as well as make it quicker and easier to show certain things that would happen regularly with characters as they emote and converse - two of the groups, `eyes` and `mouth` each have two tags that are designed to have a default that changes with each mood, and the `brow` group also has its' own default tag as well.
 
