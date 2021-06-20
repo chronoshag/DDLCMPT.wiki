@@ -14,7 +14,7 @@ All characters have a "main" pose that you must specify - this is as follows for
 
 So at the minimum, you must show a character with their name and the pose you've chosen for them.
 
-Beyond that is where the customization and automation of the MPT comes into play; there are attributes for at least the following in each of the character's "normal" poses.  These are known internally in the code as "groups", which are basically allowed groupings of attributes that may show up in the string for the sprite:
+Beyond that is where the customization and automation of the MPT comes into play; there are attributes for at least the following in each of the character's "normal" poses.  These are known internally in the code as "groups", which are basically allowed groupings of attributes that may show up in the string for the sprite.  **Only one of each of these tags** may appear in the string for the sprite, otherwise Renpy itself will produce an exception:
 
 - Their outfit
 - Their left and/or right arms
@@ -24,9 +24,9 @@ Beyond that is where the customization and automation of the MPT comes into play
 - Their eyebrows
 - And, the reason behind the name of the MPT, their moods
 
-Whenever you show a character in a pose, Renpy is looking through the string to see what attributes have been given values, but it's important to note that you do not have to give values for each attribute.  The MPT will intentionally substitute with a default for any given attribute if it does not find a tag explicitly given for it in the string.
+Whenever you show a character in a pose Renpy is looking through the string to see what attributes have been given values - but it's important to note that you do not *have* to give values for each attribute; The MPT will intentionally substitute with a default for any given attribute if it does not find a tag explicitly given for it in the string.
 
-This way, you can save time by ignoring any attributes you don't want to give values for; the system will substitute with a default in this situation.  If you want to be very specific with your posing, though, then you can specific as many of these tags as you want, and the character will be shown with those attributes exactly as you've specified them.
+This way you can save time by ignoring any attributes you don't want (or care) to give values for since the system will substitute with a default in this situation.  If you want to be very specific with your posing, though, then you can specify as many of these tags as you want, and the character will be shown with those attributes exactly as you've specified them.
 
 All of the groups for the tags should be fairly self-explanatory, but the one that needs the real explanation is the "mood" group.  This is the primary way that the MPT's designed to save time and effort for whoever is posing the sprite.
 
