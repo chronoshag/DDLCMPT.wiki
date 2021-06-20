@@ -14,7 +14,7 @@ All characters have a "main" pose that you must specify - this is as follows for
 
 So at the minimum, you must show a character with their name and the pose you've chosen for them.
 
-Beyond that is where the customization and automation of the MPT comes into play; there are attributes for at least the following in each of the character's "normal" poses.  These are known internally in the code as "groups", which are basically allowed groupings of attributes that may show up in the string for the sprite.  **Only one of each of these tags** may appear in the string for the sprite, otherwise Renpy itself will produce an exception:
+Beyond that is where the customization and automation of the MPT comes into play; there are attributes for at least the following in each of the character's "normal" poses.  These are known internally in the code as "groups", which are basically allowed groupings of attributes that may show up in the string for the sprite.  **Only one of each of these tags may appear in the string for the sprite,** otherwise Renpy itself will produce an exception:
 
 - Their outfit
 - Their left and/or right arms
